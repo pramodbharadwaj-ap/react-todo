@@ -87,7 +87,7 @@ function TodoApp() {
             value={task}
             onChange={(e) => setTask(e.target.value)} // Update input state
             type="text"
-            placeholder="Enter a task"
+            placeholder="Enter a tasks"
             className="w-full p-3 border border-gray-300 rounded-l-md"
           />
           <button
